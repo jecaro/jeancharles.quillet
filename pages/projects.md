@@ -1,7 +1,7 @@
 ---
 
 title: Projects
-lastmod: 2026-11-09
+lastmod: 2026-12-10
 toc: true
 
 ---
@@ -48,7 +48,8 @@ toc: true
 - [rainbowduino-rs](https://github.com/jecaro/rainbowduino-rs): Rust firmware 
   for the [Seeed Studio Rainbowduino v2.0][rainbowduino], an ATmega328 driver 
   board for an 8x8 RGB LED matrix, with a library to drive several boards over 
-  I2C as a single display
+  I2C as a single display. [Read 
+  more...](/posts/2026-12-10-Back-to-electronics-reviving-my-Rainbowduinos.html)
 
   arduino, rust, i2c, nix
 
