@@ -1,7 +1,7 @@
 ---
 
 title: Error handling resources for Haskell
-lastmod: 2021-10-22
+lastmod: 2026-11-26
 toc: true
 
 ---
@@ -188,6 +188,8 @@ Here are some other links related to the subject:
   Haskell](https://www.well-typed.com/blog/2015/07/checked-exceptions/)
 - [Exceptions tutorial](https://markkarpov.com/tutorial/exceptions.html)
 - [Default exception handler in Haskell](https://taylor.fausak.me/2021/04/03/default-exception-handler-in-haskell/)
+- [Exception Best 
+  Practices](https://well-typed.com/blog/2026/11/exception-best-practices/#safe-exceptions)
 
 # Conclusion
 
