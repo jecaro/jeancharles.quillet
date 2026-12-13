@@ -1,7 +1,7 @@
 ---
 
 title: Going split
-lastmod: 2024-11-21
+lastmod: 2026-12-13
 
 ---
 
@@ -97,7 +97,7 @@ multimedia keys:
 - for the right one: `Toggle mute` when pushed, `Volume up/down` when rotated
 
 The full layout is available 
-[here](https://github.com/jecaro/qmk_firmware/blob/408111ab253d5e4cfe8d75ec6949ac389f8e5e35/keyboards/sofle/keymaps/jecaro/keymap.c).
+[here](https://github.com/jecaro/qmk-keymaps/blob/375424bc30440b90a759e506aa4c7c528bba003e/keyboards/sofle/keymaps/jecaro/keymap.c).
 
 The thing that I found a bit disappointing was the OLED screens. Really it is 
 of no actual use and it is super hard to make them hold very sturdy to the 
